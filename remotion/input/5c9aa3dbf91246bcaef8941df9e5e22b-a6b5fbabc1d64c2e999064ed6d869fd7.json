@@ -1,0 +1,97 @@
+{
+  "title": "GlowBottle - Ng\u01B0\u1EDDi b\u1EA1n \u0111\u1ED3ng h\u00E0nh n\u0103ng \u0111\u1ED9ng c\u1EE7a b\u1EA1n!",
+  "durationSeconds": 15,
+  "aspectRatio": "9:16",
+  "style": "modern, clean, energetic, friendly",
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 3,
+      "type": "intro",
+      "headline": "GlowBottle - N\u00E2ng t\u1EA7m tr\u1EA3i nghi\u1EC7m c\u1EE7a b\u1EA1n!",
+      "description": "B\u00ECnh gi\u1EEF nhi\u1EC7t cao c\u1EA5p, thi\u1EBFt k\u1EBF tr\u1EBB trung, ph\u00F9 h\u1EE3p m\u1ECDi phong c\u00E1ch.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "zoom-in",
+      "caption": "Ch\u00E0o \u0111\u00F3n GlowBottle!"
+    },
+    {
+      "index": 2,
+      "start": 3,
+      "end": 6,
+      "type": "feature",
+      "headline": "Gi\u1EEF l\u1EA1nh v\u01B0\u1EE3t tr\u1ED9i, s\u1EA3ng kho\u00E1i c\u1EA3 ng\u00E0y!",
+      "description": "Th\u1EE9c u\u1ED1ng lu\u00F4n m\u00E1t l\u1EA1nh, s\u1EB5n s\u00E0ng cho m\u1ECDi ho\u1EA1t \u0111\u1ED9ng c\u1EE7a b\u1EA1n.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "fade-in",
+      "caption": "M\u00E1t l\u1EA1nh m\u1ECDi l\u00FAc, m\u1ECDi n\u01A1i!"
+    },
+    {
+      "index": 3,
+      "start": 6,
+      "end": 9,
+      "type": "feature",
+      "headline": "Thi\u1EBFt k\u1EBF th\u1EDDi th\u01B0\u1EE3ng, phong c\u00E1ch ri\u00EAng!",
+      "description": "M\u00E0u s\u1EAFc \u0111a d\u1EA1ng, h\u1ECDa ti\u1EBFt b\u1EAFt m\u1EAFt, th\u1EC3 hi\u1EC7n c\u00E1 t\u00EDnh \u0111\u1ED9c \u0111\u00E1o c\u1EE7a b\u1EA1n.",
+      "assetRefs": [
+        "reference-image-1"
+      ],
+      "animation": "slide-up",
+      "caption": "\u0110\u1EB9p t\u1EEBng chi ti\u1EBFt!"
+    },
+    {
+      "index": 4,
+      "start": 9,
+      "end": 12,
+      "type": "feature",
+      "headline": "Nh\u1ECF g\u1ECDn ti\u1EC7n l\u1EE3i, b\u1EA1n \u0111\u1ED3ng h\u00E0nh m\u1ED7i ng\u00E0y!",
+      "description": "D\u1EC5 d\u00E0ng mang theo \u0111\u1EBFn tr\u01B0\u1EDDng, v\u0103n ph\u00F2ng hay b\u1EA5t k\u1EF3 \u0111\u00E2u b\u1EA1n mu\u1ED1n.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "slide-left",
+      "caption": "Kh\u00F4ng th\u1EC3 thi\u1EBFu m\u1ED7i ng\u00E0y!"
+    },
+    {
+      "index": 5,
+      "start": 12,
+      "end": 15,
+      "type": "cta",
+      "headline": "GlowBottle - Ch\u1ECDn phong c\u00E1ch s\u1ED1ng n\u0103ng \u0111\u1ED9ng!",
+      "description": "\u0110\u1EEBng b\u1ECF l\u1EE1 c\u01A1 h\u1ED9i s\u1EDF h\u1EEFu b\u00ECnh gi\u1EEF nhi\u1EC7t \u0111\u1EB3ng c\u1EA5p n\u00E0y!",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "bounce",
+      "caption": "S\u1EAFm ngay h\u00F4m nay!"
+    }
+  ],
+  "cta": {
+    "text": "Mua ngay",
+    "position": "bottom"
+  },
+  "assets": [
+    {
+      "assetRef": "product-image-1",
+      "id": "product-image-1",
+      "type": "ProductImage",
+      "fileUrl": "render-assets/5c9aa3dbf91246bcaef8941df9e5e22b/product-image-1.jpg",
+      "url": "render-assets/5c9aa3dbf91246bcaef8941df9e5e22b/product-image-1.jpg",
+      "fileName": "images.jpg",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "assetRef": "reference-image-1",
+      "id": "reference-image-1",
+      "type": "ReferenceImage",
+      "fileUrl": "render-assets/5c9aa3dbf91246bcaef8941df9e5e22b/reference-image-1.jpg",
+      "url": "render-assets/5c9aa3dbf91246bcaef8941df9e5e22b/reference-image-1.jpg",
+      "fileName": "in-hinh-anh-len-coc-su-lam-qua-tang.jpg",
+      "mimeType": "image/jpeg"
+    }
+  ]
+}

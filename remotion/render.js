@@ -16,11 +16,22 @@ function dimensions(aspectRatio) {
 
 function debugStoryboard(storyboard) {
   const assets = Array.isArray(storyboard.assets) ? storyboard.assets : [];
-  const assetRefs = (Array.isArray(storyboard.scenes) ? storyboard.scenes : [])
+  const scenes = Array.isArray(storyboard.scenes) ? storyboard.scenes : [];
+  const assetRefs = scenes
     .flatMap((scene) => Array.isArray(scene.assetRefs) ? scene.assetRefs : [])
     .filter(Boolean);
   const availableRefs = new Set(assets.map((asset) => asset.assetRef || asset.id).filter(Boolean));
   const missingRefs = [...new Set(assetRefs.filter((assetRef) => !availableRefs.has(assetRef)))];
+  const imageAssets = assets.filter((asset) => String(asset.mimeType || '').startsWith('image/'));
+  const productAssets = imageAssets.filter((asset) => String(asset.assetRef || asset.id || '').startsWith('product-image-') || String(asset.type || '').toLowerCase().includes('product'));
+  const referenceAssets = imageAssets.filter((asset) => String(asset.assetRef || asset.id || '').startsWith('reference-image-') || String(asset.type || '').toLowerCase().includes('reference'));
+  const selectAsset = (scene) => {
+    const direct = (scene.assetRefs || []).map((ref) => assets.find((asset) => asset.assetRef === ref || asset.id === ref)).find(Boolean);
+    if (direct) return direct;
+    if ((scene.type === 'feature' || scene.type === 'product') && referenceAssets.length > 0) return referenceAssets[(scene.index - 1) % referenceAssets.length];
+    if (productAssets.length > 0) return productAssets[(scene.index - 1) % productAssets.length];
+    return imageAssets[0];
+  };
 
   console.log('[remotion] storyboard title:', storyboard.title || '(untitled)');
   console.log('[remotion] asset count:', assets.length);
@@ -32,6 +43,15 @@ function debugStoryboard(storyboard) {
     mimeType: asset.mimeType,
   }))));
   console.log('[remotion] missing assetRefs:', JSON.stringify(missingRefs));
+  console.log('[remotion] selected asset per scene:', JSON.stringify(scenes.map((scene) => {
+    const selected = selectAsset(scene);
+    return {
+      sceneIndex: scene.index,
+      sceneType: scene.type,
+      selectedAssetRef: selected ? selected.assetRef || selected.id : null,
+      selectedFileUrl: selected ? selected.fileUrl || selected.url : null,
+    };
+  })));
 }
 
 async function main() {
@@ -60,6 +80,7 @@ async function main() {
     },
     serveUrl: bundled,
     codec: 'h264',
+    imageFormat: 'jpeg',
     outputLocation: output,
     inputProps: { storyboard },
   });

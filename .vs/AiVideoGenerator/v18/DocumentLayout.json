@@ -95,8 +95,7 @@
               "RelativeToolTip": "src\\Infrastructure\\Services\\GeminiService.cs",
               "ViewState": "AgIAABwAAAAAAAAAAIA6wDMAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T12:13:34.276Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-02T12:13:34.276Z"
             },
             {
               "$type": "Document",
@@ -108,8 +107,7 @@
               "RelativeToolTip": "src\\Infrastructure\\Services\\StoryboardGeneratorService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T12:13:21.873Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-02T12:13:21.873Z"
             },
             {
               "$type": "Document",
@@ -121,8 +119,7 @@
               "RelativeToolTip": "src\\Api\\Controllers\\VideosController.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAxwCcAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T11:57:52.98Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-02T11:57:52.98Z"
             },
             {
               "$type": "Document",
@@ -134,8 +131,7 @@
               "RelativeToolTip": "src\\Api\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-02T11:51:32.637Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-02T11:51:32.637Z"
             }
           ]
         },

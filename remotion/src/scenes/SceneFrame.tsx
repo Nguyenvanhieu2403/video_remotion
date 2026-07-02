@@ -1,8 +1,12 @@
 import React from 'react';
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
-import { Caption } from '../components/Caption';
+import { CtaButton } from '../components/CtaButton';
+import { FeatureBadge } from '../components/FeatureBadge';
+import { ProductHero, ProductMotion } from '../components/ProductHero';
+import { SceneTransition } from '../components/SceneTransition';
+import { StudioBackground } from '../components/StudioBackground';
+import { TikTokCaption } from '../components/TikTokCaption';
 import { Logo } from '../components/Logo';
-import { ProductImage } from '../components/ProductImage';
 import { Storyboard, StoryboardAsset, StoryboardScene } from '../types/storyboard';
 
 export const findAssetByRef = (storyboard: Storyboard, assetRef?: string): StoryboardAsset | undefined => {
@@ -10,10 +14,53 @@ export const findAssetByRef = (storyboard: Storyboard, assetRef?: string): Story
   return storyboard.assets?.find((asset) => asset.assetRef === assetRef || asset.id === assetRef);
 };
 
-const fallbackProductAsset = (storyboard: Storyboard): StoryboardAsset | undefined =>
-  storyboard.assets?.find((asset) => (asset.assetRef || asset.id || '').startsWith('product-image-')) ??
-  storyboard.assets?.find((asset) => asset.type.toLowerCase().includes('product')) ??
-  storyboard.assets?.find((asset) => asset.mimeType.startsWith('image/'));
+const imageAssets = (storyboard: Storyboard): StoryboardAsset[] =>
+  storyboard.assets?.filter((asset) => asset.mimeType?.startsWith('image/')) ?? [];
+
+const productAssets = (storyboard: Storyboard): StoryboardAsset[] =>
+  imageAssets(storyboard).filter((asset) => {
+    const ref = asset.assetRef || asset.id || '';
+    return ref.startsWith('product-image-') || asset.type?.toLowerCase().includes('product');
+  });
+
+const referenceAssets = (storyboard: Storyboard): StoryboardAsset[] =>
+  imageAssets(storyboard).filter((asset) => {
+    const ref = asset.assetRef || asset.id || '';
+    return ref.startsWith('reference-image-') || asset.type?.toLowerCase().includes('reference');
+  });
+
+const bestAssetForScene = (storyboard: Storyboard, scene: StoryboardScene, variant: string): StoryboardAsset | undefined => {
+  const direct = scene.assetRefs?.map((ref) => findAssetByRef(storyboard, ref)).find(Boolean);
+  if (direct) return direct;
+
+  const references = referenceAssets(storyboard);
+  if ((variant === 'feature' || variant === 'product') && references.length > 0) {
+    return references[(scene.index - 1) % references.length];
+  }
+
+  const products = productAssets(storyboard);
+  if (products.length > 0) {
+    return products[(scene.index - 1) % products.length];
+  }
+
+  return imageAssets(storyboard)[0];
+};
+
+const logoAsset = (storyboard: Storyboard): StoryboardAsset | undefined =>
+  imageAssets(storyboard).find((asset) => (asset.assetRef || asset.id || '').startsWith('logo-'));
+
+const sceneConfig = (variant: 'intro' | 'product' | 'feature' | 'price' | 'cta'): {
+  layout: 'center' | 'left' | 'right' | 'close';
+  motion: ProductMotion;
+  badge: string;
+  badgeTone: 'yellow' | 'cyan' | 'pink' | 'white';
+} => {
+  if (variant === 'intro') return { layout: 'center', motion: 'intro-zoom', badge: 'NEW', badgeTone: 'cyan' };
+  if (variant === 'product') return { layout: 'close', motion: 'close-up', badge: 'HOT', badgeTone: 'pink' };
+  if (variant === 'feature') return { layout: 'right', motion: 'slide-in', badge: '24H COLD', badgeTone: 'yellow' };
+  if (variant === 'price') return { layout: 'left', motion: 'float', badge: 'HOT', badgeTone: 'pink' };
+  return { layout: 'center', motion: 'cta-bounce', badge: 'MUA NGAY', badgeTone: 'white' };
+};
 
 export const SceneFrame: React.FC<{
   scene: StoryboardScene;
@@ -22,47 +69,35 @@ export const SceneFrame: React.FC<{
 }> = ({ scene, storyboard, variant }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const entrance = spring({ frame, fps, config: { damping: 15, stiffness: 130 } });
-  const exitFade = interpolate(frame, [fps * 2.55, fps * 3], [1, 0.2], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  const primaryRef = scene.assetRefs?.[0];
-  const product = findAssetByRef(storyboard, primaryRef) ?? fallbackProductAsset(storyboard);
-  const logo = storyboard.assets?.find((asset) => (asset.assetRef || asset.id || '').startsWith('logo-'));
+  const sceneDurationFrames = Math.max(1, Math.round((scene.end - scene.start) * fps));
+  const entrance = spring({ frame, fps, config: { damping: 16, stiffness: 140 } });
+  const textY = interpolate(entrance, [0, 1], [70, 0]);
+  const textOpacity = interpolate(entrance, [0, 0.8], [0, 1], { extrapolateRight: 'clamp' });
+  const config = sceneConfig(variant);
+  const selectedAsset = bestAssetForScene(storyboard, scene, variant);
+  const selectedRef = selectedAsset?.assetRef || selectedAsset?.id || scene.assetRefs?.[0];
   const isCta = variant === 'cta';
-  const isFeature = variant === 'feature' || variant === 'price';
-  const imageScale = interpolate(entrance, [0, 1], [0.62, isCta ? 1.18 : 1]);
-  const imageX = isFeature ? Math.sin(frame / 10) * 34 : interpolate(entrance, [0, 1], [80, 0]);
-  const imageY = isCta ? Math.sin(frame / 5) * 12 : interpolate(entrance, [0, 1], [80, 0]);
-  const headlineScale = interpolate(entrance, [0, 1], [0.82, 1]);
-  const badge = variant === 'intro' ? 'NEW' : variant === 'feature' ? '24H COLD' : variant === 'price' ? 'HOT' : 'MUA NGAY';
 
   return (
-    <AbsoluteFill className={`ad-scene scene-${variant}`} style={{ opacity: exitFade }}>
-      <div className="gradient-mesh" />
-      <div className="speed-lines" />
-      <Logo asset={logo} />
-      <div className="badge-stack">
-        <span className="sticker sticker-hot">{badge}</span>
-        <span className="sticker sticker-sale">HOT</span>
-      </div>
-      <div
-        className="hero-product"
-        style={{
-          transform: `translate(${imageX}px, ${imageY}px) scale(${imageScale}) rotate(${Math.sin(frame / 18) * 2.2}deg)`,
-        }}
-      >
-        <ProductImage asset={product} assetRef={primaryRef} />
-      </div>
-      <div className="headline-wrap" style={{ transform: `scale(${headlineScale})`, opacity: entrance }}>
-        <p className="scene-kicker">{scene.type}</p>
+    <AbsoluteFill className={`cinematic-scene scene-${variant} layout-${config.layout}`}>
+      <StudioBackground variant={variant} />
+      <Logo asset={logoAsset(storyboard)} />
+      <ProductHero asset={selectedAsset} assetRef={selectedRef} motion={config.motion} layout={config.layout} />
+
+      <div className="headline-panel" style={{ opacity: textOpacity, transform: `translateY(${textY}px)` }}>
+        <span className="micro-label">{variant === 'cta' ? 'limited offer' : scene.type}</span>
         <h1>{scene.headline}</h1>
-        <p className="subline">{scene.description}</p>
+        <p>{scene.description}</p>
       </div>
-      {isCta ? (
-        <div className="cta-button" style={{ transform: `translateY(${Math.sin(frame / 4) * 14}px)` }}>
-          {storyboard.cta?.text || 'MUA NGAY'}
-        </div>
-      ) : null}
-      <Caption text={scene.caption || storyboard.cta.text} animation={scene.animation} />
+
+      <div className="badge-orbit">
+        <FeatureBadge label={config.badge} tone={config.badgeTone} />
+        <FeatureBadge label={variant === 'feature' ? 'NEW' : 'HOT'} tone="cyan" delay={8} />
+      </div>
+
+      {isCta ? <CtaButton text={storyboard.cta?.text || 'MUA NGAY'} /> : null}
+      <TikTokCaption text={scene.caption || storyboard.cta?.text || 'Mua ngay'} />
+      <SceneTransition durationInFrames={sceneDurationFrames} />
     </AbsoluteFill>
   );
 };
