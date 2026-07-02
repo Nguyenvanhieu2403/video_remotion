@@ -1,0 +1,77 @@
+{
+  "title": "GlowBottle: N\u0103ng L\u01B0\u1EE3ng C\u1EE7a B\u1EA1n!",
+  "durationSeconds": 15,
+  "aspectRatio": "9:16",
+  "style": "modern, clean, energetic",
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 3,
+      "type": "intro",
+      "headline": "GlowBottle: N\u0103ng l\u01B0\u1EE3ng m\u1ED7i ng\u00E0y!",
+      "description": "B\u00ECnh n\u01B0\u1EDBc gi\u1EEF nhi\u1EC7t cao c\u1EA5p, thi\u1EBFt k\u1EBF tr\u1EBB trung, n\u0103ng \u0111\u1ED9ng.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "zoom-in",
+      "caption": "Phong c\u00E1ch c\u1EE7a b\u1EA1n."
+    },
+    {
+      "index": 2,
+      "start": 3,
+      "end": 7,
+      "type": "feature",
+      "headline": "Gi\u1EEF l\u1EA1nh ho\u00E0n h\u1EA3o, su\u1ED1t 24h!",
+      "description": "N\u01B0\u1EDBc m\u00E1t l\u1EA1nh s\u1EA3ng kho\u00E1i, d\u00F9 b\u1EA1n \u1EDF b\u1EA5t c\u1EE9 \u0111\u00E2u.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "fade-in",
+      "caption": "\u0110\u1ED3ng h\u00E0nh c\u00F9ng b\u1EA1n."
+    },
+    {
+      "index": 3,
+      "start": 7,
+      "end": 11,
+      "type": "feature",
+      "headline": "Ti\u1EC7n l\u1EE3i mang theo m\u1ED7i ng\u00E0y!",
+      "description": "Nh\u1EB9 nh\u00E0ng, b\u1EC1n b\u1EC9, ph\u00F9 h\u1EE3p m\u1ECDi ho\u1EA1t \u0111\u1ED9ng c\u1EE7a b\u1EA1n.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "slide-left",
+      "caption": "Cho h\u1ECDc sinh, sinh vi\u00EAn, d\u00E2n v\u0103n ph\u00F2ng."
+    },
+    {
+      "index": 4,
+      "start": 11,
+      "end": 14,
+      "type": "product",
+      "headline": "GlowBottle: Ch\u1EA5t l\u01B0\u1EE3ng v\u01B0\u1EE3t tr\u1ED9i!",
+      "description": "Thi\u1EBFt k\u1EBF \u0111\u1EB9p, gi\u1EEF nhi\u1EC7t l\u00E2u, b\u1EA1n \u0111\u1ED3ng h\u00E0nh l\u00FD t\u01B0\u1EDFng.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "rotate-slow",
+      "caption": "S\u1EA3n ph\u1EA9m kh\u00F4ng th\u1EC3 thi\u1EBFu."
+    },
+    {
+      "index": 5,
+      "start": 14,
+      "end": 15,
+      "type": "cta",
+      "headline": "\u0110\u1EEBng b\u1ECF l\u1EE1!",
+      "description": "S\u1EDF h\u1EEFu ngay GlowBottle \u0111\u1EC3 tr\u1EA3i nghi\u1EC7m s\u1EF1 kh\u00E1c bi\u1EC7t.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "bounce",
+      "caption": "Mua ngay h\u00F4m nay!"
+    }
+  ],
+  "cta": {
+    "text": "Mua ngay",
+    "position": "bottom"
+  }
+}

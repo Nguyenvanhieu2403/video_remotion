@@ -1,0 +1,83 @@
+{
+  "title": "GlowBottle launch reel",
+  "durationSeconds": 15,
+  "aspectRatio": "9:16",
+  "style": "modern, clean, energetic",
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 3,
+      "type": "intro",
+      "headline": "Kh\u00E1m ph\u00E1 GlowBottle",
+      "description": "Hook m\u1EDF \u0111\u1EA7u v\u1EDBi s\u1EA3n ph\u1EA9m/logo.",
+      "assetRefs": [
+        "productimage-1",
+        "logo-1"
+      ],
+      "animation": "zoom-in",
+      "caption": "S\u1EB5n s\u00E0ng n\u00E2ng c\u1EA5p tr\u1EA3i nghi\u1EC7m v\u1EDBi GlowBottle?"
+    },
+    {
+      "index": 2,
+      "start": 3,
+      "end": 6,
+      "type": "product",
+      "headline": "GlowBottle",
+      "description": "A stylish insulated bottle for commuters, gym users, and creators who want a premium everyday accessory.",
+      "assetRefs": [
+        "productimage-1",
+        "logo-1"
+      ],
+      "animation": "fade-in",
+      "caption": "Thi\u1EBFt k\u1EBF n\u1ED5i b\u1EADt, d\u1EC5 nh\u1EDB, ph\u00F9 h\u1EE3p m\u1ECDi chi\u1EBFn d\u1ECBch."
+    },
+    {
+      "index": 3,
+      "start": 6,
+      "end": 9,
+      "type": "feature",
+      "headline": "\u0110i\u1EC3m n\u1ED5i b\u1EADt",
+      "description": "Make the video feel premium, fast, and suitable for TikTok/Reels. Emphasize leak-proof design and a launch offer.",
+      "assetRefs": [
+        "productimage-1",
+        "logo-1"
+      ],
+      "animation": "slide-up",
+      "caption": "T\u1EADp trung v\u00E0o l\u1EE3i \u00EDch m\u00E0 kh\u00E1ch h\u00E0ng c\u1EA3m nh\u1EADn ngay."
+    },
+    {
+      "index": 4,
+      "start": 9,
+      "end": 12,
+      "type": "price",
+      "headline": "\u01AFu \u0111\u00E3i h\u00F4m nay",
+      "description": "T\u1EA1o c\u1EA3m gi\u00E1c kh\u1EA9n tr\u01B0\u01A1ng nh\u01B0ng v\u1EABn tinh t\u1EBF.",
+      "assetRefs": [
+        "productimage-1",
+        "logo-1"
+      ],
+      "animation": "slide-left",
+      "caption": "\u01AFu \u0111\u00E3i gi\u1EDBi h\u1EA1n cho kh\u00E1ch h\u00E0ng h\u00E0nh \u0111\u1ED9ng s\u1EDBm."
+    },
+    {
+      "index": 5,
+      "start": 12,
+      "end": 15,
+      "type": "cta",
+      "headline": "Mua ngay",
+      "description": "K\u1EBFt th\u00FAc b\u1EB1ng l\u1EDDi k\u00EAu g\u1ECDi h\u00E0nh \u0111\u1ED9ng r\u00F5 r\u00E0ng.",
+      "assetRefs": [
+        "productimage-1",
+        "logo-1"
+      ],
+      "animation": "bounce",
+      "caption": "Nh\u1EA5n \u0111\u1EC3 nh\u1EADn t\u01B0 v\u1EA5n v\u00E0 \u0111\u1EB7t h\u00E0ng ngay."
+    }
+  ],
+  "assets": [],
+  "cta": {
+    "text": "Mua ngay",
+    "position": "bottom"
+  }
+}

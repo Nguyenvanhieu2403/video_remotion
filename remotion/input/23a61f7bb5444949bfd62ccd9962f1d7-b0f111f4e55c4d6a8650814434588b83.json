@@ -1,0 +1,78 @@
+{
+  "title": "GlowBottle: N\u0103ng l\u01B0\u1EE3ng t\u01B0\u01A1i m\u00E1t m\u1ED7i ng\u00E0y!",
+  "durationSeconds": 15,
+  "aspectRatio": "9:16",
+  "style": "modern, clean, energetic, friendly",
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 3,
+      "type": "intro",
+      "headline": "GlowBottle: Phong c\u00E1ch c\u1EE7a b\u1EA1n!",
+      "description": "B\u00ECnh n\u01B0\u1EDBc gi\u1EEF nhi\u1EC7t cao c\u1EA5p, thi\u1EBFt k\u1EBF tr\u1EBB trung, n\u0103ng \u0111\u1ED9ng.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "zoom-in",
+      "caption": "Lu\u00F4n s\u00E0nh \u0111i\u1EC7u, lu\u00F4n t\u01B0\u01A1i m\u1EDBi."
+    },
+    {
+      "index": 2,
+      "start": 3,
+      "end": 7,
+      "type": "feature",
+      "headline": "Gi\u1EEF l\u1EA1nh \u0111\u1EBFn 24 gi\u1EDD!",
+      "description": "Th\u1EE9c u\u1ED1ng m\u00E1t l\u1EA1nh su\u1ED1t c\u1EA3 ng\u00E0y d\u00E0i, d\u00F9 b\u1EA1n \u1EDF b\u1EA5t c\u1EE9 \u0111\u00E2u.",
+      "assetRefs": [
+        "product-image-2"
+      ],
+      "animation": "fade-in",
+      "caption": "M\u00E1t l\u1EA1nh t\u1EE9c th\u00EC, s\u1EA3ng kho\u00E1i d\u00E0i l\u00E2u."
+    },
+    {
+      "index": 3,
+      "start": 7,
+      "end": 11,
+      "type": "feature",
+      "headline": "Thi\u1EBFt k\u1EBF \u0111\u1EB9p, d\u1EC5 d\u00E0ng mang theo!",
+      "description": "Ki\u1EC3u d\u00E1ng th\u1EDDi trang, nh\u1ECF g\u1ECDn, v\u1EEBa v\u1EB7n trong m\u1ECDi t\u00FAi x\u00E1ch.",
+      "assetRefs": [
+        "product-image-3"
+      ],
+      "animation": "slide-left",
+      "caption": "Ng\u01B0\u1EDDi b\u1EA1n \u0111\u1ED3ng h\u00E0nh l\u00FD t\u01B0\u1EDFng cho m\u1ECDi ho\u1EA1t \u0111\u1ED9ng."
+    },
+    {
+      "index": 4,
+      "start": 11,
+      "end": 14,
+      "type": "product",
+      "headline": "D\u00E0nh cho m\u1ECDi kho\u1EA3nh kh\u1EAFc c\u1EE7a b\u1EA1n!",
+      "description": "Ph\u00F9 h\u1EE3p cho h\u1ECDc sinh, sinh vi\u00EAn v\u00E0 d\u00E2n v\u0103n ph\u00F2ng. Lu\u00F4n b\u00EAn b\u1EA1n.",
+      "assetRefs": [
+        "lifestyle-image-1",
+        "lifestyle-image-2"
+      ],
+      "animation": "slide-up",
+      "caption": "T\u1EEB l\u1EDBp h\u1ECDc \u0111\u1EBFn v\u0103n ph\u00F2ng, lu\u00F4n n\u0103ng \u0111\u1ED9ng!"
+    },
+    {
+      "index": 5,
+      "start": 14,
+      "end": 15,
+      "type": "cta",
+      "headline": "S\u1EDF h\u1EEFu ngay GlowBottle!",
+      "description": "N\u00E2ng t\u1EA7m phong c\u00E1ch, gi\u1EEF tr\u1ECDn n\u0103ng l\u01B0\u1EE3ng.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "bounce",
+      "caption": "Kh\u00E1m ph\u00E1 ngay h\u00F4m nay!"
+    }
+  ],
+  "cta": {
+    "text": "Mua ngay",
+    "position": "bottom"
+  }
+}

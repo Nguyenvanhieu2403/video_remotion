@@ -1,0 +1,56 @@
+{
+  "title": "GlowBottle: Năng lượng tươi mát mỗi ngày!",
+  "durationSeconds": 15,
+  "aspectRatio": "9:16",
+  "style": "modern, clean, energetic, friendly",
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 3,
+      "type": "intro",
+      "headline": "GlowBottle: Phong cách của bạn!",
+      "description": "Bình nước giữ nhiệt cao cấp, thiết kế trẻ trung, năng động.",
+      "assetRefs": ["product-image-1"],
+      "animation": "zoom-in",
+      "caption": "Luôn sành điệu, luôn tươi mới."
+    },
+    {
+      "index": 2,
+      "start": 3,
+      "end": 7,
+      "type": "feature",
+      "headline": "Giữ lạnh đến 24 giờ!",
+      "description": "Thức uống mát lạnh suốt cả ngày dài.",
+      "assetRefs": ["product-image-1"],
+      "animation": "fade-in",
+      "caption": "Mát lạnh tức thì, sảng khoái dài lâu."
+    },
+    {
+      "index": 3,
+      "start": 7,
+      "end": 11,
+      "type": "feature",
+      "headline": "Thiết kế đẹp, dễ mang theo!",
+      "description": "Kiểu dáng thời trang, nhỏ gọn, tiện dụng.",
+      "assetRefs": ["product-image-1"],
+      "animation": "slide-left",
+      "caption": "Người bạn đồng hành lý tưởng."
+    },
+    {
+      "index": 4,
+      "start": 11,
+      "end": 15,
+      "type": "cta",
+      "headline": "Sở hữu ngay GlowBottle!",
+      "description": "Nâng tầm phong cách, giữ trọn năng lượng.",
+      "assetRefs": ["product-image-1"],
+      "animation": "bounce",
+      "caption": "Khám phá ngay hôm nay!"
+    }
+  ],
+  "cta": {
+    "text": "Mua ngay",
+    "position": "bottom"
+  }
+}

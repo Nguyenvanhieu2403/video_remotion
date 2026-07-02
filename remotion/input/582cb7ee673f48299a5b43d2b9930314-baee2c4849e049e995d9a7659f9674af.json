@@ -1,0 +1,118 @@
+{
+  "title": "GlowBottle: B\u00ECnh n\u01B0\u1EDBc gi\u1EEF nhi\u1EC7t, n\u0103ng \u0111\u1ED9ng m\u1ED7i ng\u00E0y!",
+  "durationSeconds": 15,
+  "aspectRatio": "9:16",
+  "style": "modern, clean, energetic",
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 3,
+      "type": "intro",
+      "headline": "GlowBottle: N\u0103ng \u0111\u1ED9ng m\u1ED7i ng\u00E0y!",
+      "description": "Gi\u1EDBi thi\u1EC7u GlowBottle - b\u00ECnh n\u01B0\u1EDBc gi\u1EEF nhi\u1EC7t cao c\u1EA5p, thi\u1EBFt k\u1EBF tr\u1EBB trung.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "zoom-in",
+      "caption": "B\u00ECnh n\u01B0\u1EDBc gi\u1EEF nhi\u1EC7t cao c\u1EA5p, phong c\u00E1ch."
+    },
+    {
+      "index": 2,
+      "start": 3,
+      "end": 6,
+      "type": "feature",
+      "headline": "Gi\u1EEF l\u1EA1nh ho\u00E0n h\u1EA3o!",
+      "description": "Tr\u1EA3i nghi\u1EC7m \u0111\u1ED3 u\u1ED1ng m\u00E1t l\u1EA1nh su\u1ED1t c\u1EA3 ng\u00E0y d\u00E0i, b\u1EA5t k\u1EC3 th\u1EDDi ti\u1EBFt.",
+      "assetRefs": [
+        "product-image-1",
+        "reference-image-1"
+      ],
+      "animation": "fade-in",
+      "caption": "M\u00E1t l\u1EA1nh s\u1EA3ng kho\u00E1i \u0111\u1EBFn gi\u1ECDt cu\u1ED1i c\u00F9ng."
+    },
+    {
+      "index": 3,
+      "start": 6,
+      "end": 9,
+      "type": "feature",
+      "headline": "Thi\u1EBFt k\u1EBF th\u1EDDi th\u01B0\u1EE3ng, d\u1EC5 mang theo!",
+      "description": "GlowBottle v\u1EDBi thi\u1EBFt k\u1EBF hi\u1EC7n \u0111\u1EA1i, ph\u00F9 h\u1EE3p v\u1EDBi m\u1ECDi phong c\u00E1ch v\u00E0 d\u1EC5 d\u00E0ng mang \u0111i.",
+      "assetRefs": [
+        "product-image-1",
+        "reference-image-2"
+      ],
+      "animation": "slide-left",
+      "caption": "Phong c\u00E1ch ri\u00EAng c\u1EE7a b\u1EA1n, lu\u00F4n b\u00EAn b\u1EA1n."
+    },
+    {
+      "index": 4,
+      "start": 9,
+      "end": 12,
+      "type": "feature",
+      "headline": "\u0110\u1ED3ng h\u00E0nh c\u00F9ng b\u1EA1n m\u1ECDi l\u00FAc m\u1ECDi n\u01A1i!",
+      "description": "T\u1EEB l\u1EDBp h\u1ECDc, th\u01B0 vi\u1EC7n \u0111\u1EBFn v\u0103n ph\u00F2ng, GlowBottle l\u00E0 ng\u01B0\u1EDDi b\u1EA1n \u0111\u1ED3ng h\u00E0nh l\u00FD t\u01B0\u1EDFng.",
+      "assetRefs": [
+        "product-image-1",
+        "reference-image-3"
+      ],
+      "animation": "slide-up",
+      "caption": "Ho\u00E0n h\u1EA3o cho h\u1ECDc sinh, sinh vi\u00EAn, d\u00E2n v\u0103n ph\u00F2ng."
+    },
+    {
+      "index": 5,
+      "start": 12,
+      "end": 15,
+      "type": "cta",
+      "headline": "GlowBottle: L\u1EF1a ch\u1ECDn ho\u00E0n h\u1EA3o cho b\u1EA1n!",
+      "description": "\u0110\u1EEBng b\u1ECF l\u1EE1 GlowBottle - n\u00E2ng t\u1EA7m tr\u1EA3i nghi\u1EC7m \u0111\u1ED3 u\u1ED1ng h\u00E0ng ng\u00E0y c\u1EE7a b\u1EA1n.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "bounce",
+      "caption": "S\u1EAFm ngay GlowBottle c\u1EE7a b\u1EA1n!"
+    }
+  ],
+  "cta": {
+    "text": "Mua ngay",
+    "position": "bottom"
+  },
+  "assets": [
+    {
+      "assetRef": "reference-image-1",
+      "id": "reference-image-1",
+      "type": "ReferenceImage",
+      "fileUrl": "render-assets/582cb7ee673f48299a5b43d2b9930314/reference-image-1.jpg",
+      "url": "render-assets/582cb7ee673f48299a5b43d2b9930314/reference-image-1.jpg",
+      "fileName": "images.jpg",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "assetRef": "product-image-1",
+      "id": "product-image-1",
+      "type": "ProductImage",
+      "fileUrl": "render-assets/582cb7ee673f48299a5b43d2b9930314/product-image-1.jpg",
+      "url": "render-assets/582cb7ee673f48299a5b43d2b9930314/product-image-1.jpg",
+      "fileName": "images.jpg",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "assetRef": "reference-image-2",
+      "id": "reference-image-2",
+      "type": "ReferenceImage",
+      "fileUrl": "render-assets/582cb7ee673f48299a5b43d2b9930314/reference-image-2.jpg",
+      "url": "render-assets/582cb7ee673f48299a5b43d2b9930314/reference-image-2.jpg",
+      "fileName": "in-hinh-anh-len-coc-su-lam-qua-tang.jpg",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "assetRef": "reference-image-3",
+      "id": "reference-image-3",
+      "type": "ReferenceImage",
+      "fileUrl": "render-assets/582cb7ee673f48299a5b43d2b9930314/reference-image-3.jpg",
+      "url": "render-assets/582cb7ee673f48299a5b43d2b9930314/reference-image-3.jpg",
+      "fileName": "in-hinh-anh-len-coc-su-lam-qua-tang.jpg",
+      "mimeType": "image/jpeg"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Personal_Project\\Remotion_Codex\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7ED0B1-F444-446F-B890-425CF766A5E9}|src\\Application\\Application.csproj|e:\\personal_project\\remotion_codex\\src\\application\\services\\videoprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A7ED0B1-F444-446F-B890-425CF766A5E9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\services\\videoprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F1A0710-3183-4888-94DC-BEC7A8776AAE}|src\\Api\\Api.csproj|e:\\personal_project\\remotion_codex\\src\\api\\controllers\\videoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F1A0710-3183-4888-94DC-BEC7A8776AAE}|src\\Api\\Api.csproj|solutionrelative:src\\api\\controllers\\videoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1935444-122A-4226-82D3-D86D63056F33}|src\\Infrastructure\\Infrastructure.csproj|e:\\personal_project\\remotion_codex\\src\\infrastructure\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1935444-122A-4226-82D3-D86D63056F33}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1935444-122A-4226-82D3-D86D63056F33}|src\\Infrastructure\\Infrastructure.csproj|e:\\personal_project\\remotion_codex\\src\\infrastructure\\services\\storyboardgeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1935444-122A-4226-82D3-D86D63056F33}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\services\\storyboardgeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F1A0710-3183-4888-94DC-BEC7A8776AAE}|src\\Api\\Api.csproj|e:\\personal_project\\remotion_codex\\src\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9F1A0710-3183-4888-94DC-BEC7A8776AAE}|src\\Api\\Api.csproj|solutionrelative:src\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VideoProjectService.cs",
+              "DocumentMoniker": "E:\\Personal_Project\\Remotion_Codex\\src\\Application\\Services\\VideoProjectService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Services\\VideoProjectService.cs",
+              "ToolTip": "E:\\Personal_Project\\Remotion_Codex\\src\\Application\\Services\\VideoProjectService.cs",
+              "RelativeToolTip": "src\\Application\\Services\\VideoProjectService.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAASwFAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T12:19:15.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GeminiService.cs",
+              "DocumentMoniker": "E:\\Personal_Project\\Remotion_Codex\\src\\Infrastructure\\Services\\GeminiService.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Services\\GeminiService.cs",
+              "ToolTip": "E:\\Personal_Project\\Remotion_Codex\\src\\Infrastructure\\Services\\GeminiService.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Services\\GeminiService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIA6wDMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T12:13:34.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StoryboardGeneratorService.cs",
+              "DocumentMoniker": "E:\\Personal_Project\\Remotion_Codex\\src\\Infrastructure\\Services\\StoryboardGeneratorService.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Services\\StoryboardGeneratorService.cs",
+              "ToolTip": "E:\\Personal_Project\\Remotion_Codex\\src\\Infrastructure\\Services\\StoryboardGeneratorService.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Services\\StoryboardGeneratorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T12:13:21.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VideosController.cs",
+              "DocumentMoniker": "E:\\Personal_Project\\Remotion_Codex\\src\\Api\\Controllers\\VideosController.cs",
+              "RelativeDocumentMoniker": "src\\Api\\Controllers\\VideosController.cs",
+              "ToolTip": "E:\\Personal_Project\\Remotion_Codex\\src\\Api\\Controllers\\VideosController.cs",
+              "RelativeToolTip": "src\\Api\\Controllers\\VideosController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T11:57:52.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Personal_Project\\Remotion_Codex\\src\\Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Api\\appsettings.json",
+              "ToolTip": "E:\\Personal_Project\\Remotion_Codex\\src\\Api\\appsettings.json",
+              "RelativeToolTip": "src\\Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-02T11:51:32.637Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 170,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

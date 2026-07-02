@@ -1,0 +1,93 @@
+{
+  "title": "GlowBottle: N\u01B0\u1EDBc M\u00E1t M\u1ECDi L\u00FAc, M\u1ECDi N\u01A1i",
+  "durationSeconds": 15,
+  "aspectRatio": "9:16",
+  "style": "modern, clean, energetic",
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 3,
+      "type": "intro",
+      "headline": "GlowBottle: N\u01B0\u1EDBc m\u00E1t c\u1EA3 ng\u00E0y d\u00E0i!",
+      "description": "Ng\u01B0\u1EDDi b\u1EA1n \u0111\u1ED3ng h\u00E0nh l\u00FD t\u01B0\u1EDFng cho m\u1ECDi ho\u1EA1t \u0111\u1ED9ng.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "zoom-in",
+      "caption": "GlowBottle - B\u00ECnh n\u01B0\u1EDBc gi\u1EEF nhi\u1EC7t cao c\u1EA5p."
+    },
+    {
+      "index": 2,
+      "start": 3,
+      "end": 7,
+      "type": "feature",
+      "headline": "Gi\u1EEF l\u1EA1nh \u0111\u1EBFn 12 gi\u1EDD!",
+      "description": "Lu\u00F4n s\u1EA3ng kho\u00E1i d\u00F9 \u0111i h\u1ECDc, \u0111i l\u00E0m hay t\u1EADp luy\u1EC7n.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "slide-up",
+      "caption": "C\u00F4ng ngh\u1EC7 gi\u1EEF nhi\u1EC7t \u0111\u1ED9t ph\u00E1."
+    },
+    {
+      "index": 3,
+      "start": 7,
+      "end": 11,
+      "type": "feature",
+      "headline": "Thi\u1EBFt k\u1EBF tr\u1EBB trung, ti\u1EC7n l\u1EE3i mang theo.",
+      "description": "Phong c\u00E1ch c\u00F9ng b\u1EA1n \u0111\u1EBFn m\u1ECDi n\u01A1i.",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "slide-left",
+      "caption": "Nh\u1ECF g\u1ECDn, th\u1EDDi trang."
+    },
+    {
+      "index": 4,
+      "start": 11,
+      "end": 15,
+      "type": "cta",
+      "headline": "S\u1EB5n s\u00E0ng cho m\u1ECDi cu\u1ED9c phi\u00EAu l\u01B0u?",
+      "description": "Ch\u1ECDn GlowBottle ngay h\u00F4m nay!",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "fade-in",
+      "caption": "Mua ngay \u0111\u1EC3 tr\u1EA3i nghi\u1EC7m!"
+    }
+  ],
+  "cta": {
+    "text": "Mua ngay",
+    "position": "bottom"
+  },
+  "assets": [
+    {
+      "assetRef": "product-image-1",
+      "id": "product-image-1",
+      "type": "ProductImage",
+      "fileUrl": "http://localhost:5134/api/files/13fbf2badf764af3ac442938499620dd%2F2b8baa4018464db3b0a37f2a46c32003-images.jpg",
+      "url": "http://localhost:5134/api/files/13fbf2badf764af3ac442938499620dd%2F2b8baa4018464db3b0a37f2a46c32003-images.jpg",
+      "fileName": "images.jpg",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "assetRef": "reference-image-1",
+      "id": "reference-image-1",
+      "type": "ReferenceImage",
+      "fileUrl": "http://localhost:5134/api/files/13fbf2badf764af3ac442938499620dd%2F3f4ed1ce92ea4e4b95b40fc20fa55475-in-hinh-anh-len-coc-su-lam-qua-tang.jpg",
+      "url": "http://localhost:5134/api/files/13fbf2badf764af3ac442938499620dd%2F3f4ed1ce92ea4e4b95b40fc20fa55475-in-hinh-anh-len-coc-su-lam-qua-tang.jpg",
+      "fileName": "in-hinh-anh-len-coc-su-lam-qua-tang.jpg",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "assetRef": "reference-image-2",
+      "id": "reference-image-2",
+      "type": "ReferenceImage",
+      "fileUrl": "http://localhost:5134/api/files/13fbf2badf764af3ac442938499620dd%2Fb5bd8c5ef70b43cb8489ea5dec50c11a-co%CC%82%CC%81c-2-.jpg",
+      "url": "http://localhost:5134/api/files/13fbf2badf764af3ac442938499620dd%2Fb5bd8c5ef70b43cb8489ea5dec50c11a-co%CC%82%CC%81c-2-.jpg",
+      "fileName": "co\u0302\u0301c-2-.jpg",
+      "mimeType": "image/jpeg"
+    }
+  ]
+}

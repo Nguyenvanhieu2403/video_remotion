@@ -1,0 +1,88 @@
+{
+  "durationSeconds": 15,
+  "style": "modern, clean, energetic",
+  "title": "Smoke test ad",
+  "aspectRatio": "9:16",
+  "cta": {
+    "position": "bottom",
+    "text": "MUA NGAY"
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "description": "M\u1EDF \u0111\u1EA7u nhanh ki\u1EC3u Reels",
+      "headline": "S\u1EA2N PH\u1EA8M M\u1EDAI",
+      "type": "intro",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "zoom-in",
+      "index": 1,
+      "end": 3,
+      "caption": "N\u1ED5i b\u1EADt trong 3 gi\u00E2y \u0111\u1EA7u ti\u00EAn."
+    },
+    {
+      "start": 3,
+      "description": "\u1EA2nh s\u1EA3n ph\u1EA9m l\u00E0 trung t\u00E2m",
+      "headline": "THI\u1EBET K\u1EBE N\u1ED4I B\u1EACT",
+      "type": "product",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "slide-up",
+      "index": 2,
+      "end": 6,
+      "caption": "H\u00ECnh \u1EA3nh l\u1EDBn, r\u00F5, chuy\u1EC3n \u0111\u1ED9ng li\u00EAn t\u1EE5c."
+    },
+    {
+      "start": 6,
+      "description": "Badge t\u00EDnh n\u0103ng xu\u1EA5t hi\u1EC7n nhanh",
+      "headline": "24H COLD",
+      "type": "feature",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "slide-left",
+      "index": 3,
+      "end": 9,
+      "caption": "Gi\u1EEF l\u1EA1nh c\u1EA3 ng\u00E0y."
+    },
+    {
+      "start": 9,
+      "description": "T\u1EA1o c\u1EA3m gi\u00E1c kh\u1EA9n tr\u01B0\u01A1ng",
+      "headline": "\u01AFU \u0110\u00C3I HOT",
+      "type": "price",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "fade-in",
+      "index": 4,
+      "end": 12,
+      "caption": "Ch\u1EC9 h\u00F4m nay."
+    },
+    {
+      "start": 12,
+      "description": "K\u1EBFt th\u00FAc b\u1EB1ng CTA r\u00F5",
+      "headline": "MUA NGAY",
+      "type": "cta",
+      "assetRefs": [
+        "product-image-1"
+      ],
+      "animation": "bounce",
+      "index": 5,
+      "end": 15,
+      "caption": "Nh\u1EA5n \u0111\u1EC3 \u0111\u1EB7t h\u00E0ng ngay."
+    }
+  ],
+  "assets": [
+    {
+      "assetRef": "product-image-1",
+      "id": "product-image-1",
+      "type": "ProductImage",
+      "fileUrl": "render-assets/288443da22b54d32bc13d32aaf1ce602/product-image-1.png",
+      "url": "render-assets/288443da22b54d32bc13d32aaf1ce602/product-image-1.png",
+      "fileName": "glowbottle.png",
+      "mimeType": "image/png"
+    }
+  ]
+}

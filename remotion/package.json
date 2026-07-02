@@ -1,0 +1,24 @@
+{
+  "name": "ai-video-generator-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/Root.tsx",
+    "render": "node render.js --input ./input/storyboard.json --output ./output/video.mp4",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.316",
+    "@remotion/cli": "^4.0.316",
+    "@remotion/renderer": "^4.0.316",
+    "remotion": "^4.0.316",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.2.79",
+    "@types/react-dom": "^18.2.25",
+    "typescript": "^5.4.5"
+  }
+}

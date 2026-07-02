@@ -1,0 +1,78 @@
+{
+  "title": "GlowBottle launch",
+  "durationSeconds": 15,
+  "aspectRatio": "9:16",
+  "style": "modern, clean, energetic",
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 3,
+      "type": "intro",
+      "headline": "GlowBottle",
+      "description": "A premium opener for a lifestyle hydration product.",
+      "assetRefs": ["product-image-1"],
+      "animation": "zoom-in",
+      "caption": "Hydration that looks good on camera."
+    },
+    {
+      "index": 2,
+      "start": 3,
+      "end": 6,
+      "type": "product",
+      "headline": "Built for every day",
+      "description": "Show the product clearly with clean motion.",
+      "assetRefs": ["product-image-1"],
+      "animation": "fade-in",
+      "caption": "Keeps drinks cold and your bag dry."
+    },
+    {
+      "index": 3,
+      "start": 6,
+      "end": 9,
+      "type": "feature",
+      "headline": "No leaks",
+      "description": "Feature beat with confident copy.",
+      "assetRefs": ["product-image-1"],
+      "animation": "slide-up",
+      "caption": "Designed for commutes, gyms, and long days."
+    },
+    {
+      "index": 4,
+      "start": 9,
+      "end": 12,
+      "type": "price",
+      "headline": "Launch offer",
+      "description": "Create urgency around price or promo.",
+      "assetRefs": ["product-image-1"],
+      "animation": "slide-left",
+      "caption": "This week only."
+    },
+    {
+      "index": 5,
+      "start": 12,
+      "end": 15,
+      "type": "cta",
+      "headline": "Mua ngay",
+      "description": "End with a clear call to action.",
+      "assetRefs": ["product-image-1"],
+      "animation": "bounce",
+      "caption": "Tap to order today."
+    }
+  ],
+  "assets": [
+    {
+      "assetRef": "product-image-1",
+      "id": "product-image-1",
+      "type": "ProductImage",
+      "fileUrl": "sample-product.svg",
+      "url": "sample-product.svg",
+      "fileName": "sample-product.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "cta": {
+    "text": "Mua ngay",
+    "position": "bottom"
+  }
+}
